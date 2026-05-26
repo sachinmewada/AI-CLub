@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MPOnline AI Club 🚀</title>
+    <title>Enterprise AI Club 🚀</title>
     <meta name="description" content="Join 8 teams building AI prototypes across G2C, B2C, Higher Ed, Kiosks & more">
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#004080">
@@ -20,7 +20,7 @@
 <body>
     <!-- Theme Toggle -->
     <header class="header">
-        <div class="logo">MPOnline <span class="accent">AI Club</span></div>
+        <div class="logo">Enterprise <span class="accent">AI Club</span></div>
         <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
             <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                 fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -47,10 +47,10 @@
             <div class="hero-bg-animated"></div>
             <div class="hero-content fade-in">
                 <div class="badge">Innovation Hub</div>
-                <h1>MPOnline AI Club 🚀<br><span class="gradient-text">Vibe Code Innovation</span></h1>
+                <h1>Enterprise AI Club 🚀<br><span class="gradient-text">Vibe Code Innovation</span></h1>
                 <p class="subtitle">Join 8 specialized teams building AI prototypes to transform Citizen Services (G2C),
                     Kiosks, Higher Education, and internal operations.</p>
-                <a href="#discord-link" class="cta-button">Join Discord</a>
+                <a href="#" class="cta-button open-chat-trigger">ConnectWithMPOTeams</a>
             </div>
         </section>
 
@@ -59,20 +59,20 @@
             <div class="container fade-in">
                 <div class="section-header">
                     <h2>Our <span class="gradient-text">Mission</span></h2>
-                    <p>We are a community of passionate builders within MPOnline dedicated to leveraging AI to solve
+                    <p>We are a community of passionate builders within Enterprise dedicated to leveraging AI to solve
                         real-world problems. Our goal is twofold: dramatically improve the experience of Madhya Pradesh
                         citizens and empower our internal teams with cutting-edge tools.</p>
                 </div>
                 <div class="mission-grid">
                     <div class="glass-card mission-card">
                         <div class="card-icon">👥</div>
-                        <h3>For MP Citizens</h3>
+                        <h3>For End Users</h3>
                         <p>Delivering faster, more accessible, and intuitive digital services across the state. From
                             AI-driven smart kiosks in rural areas to 24/7 multilingual citizen support bots.</p>
                     </div>
                     <div class="glass-card mission-card">
                         <div class="card-icon">💼</div>
-                        <h3>For MPOnline Team</h3>
+                        <h3>For Enterprise Team</h3>
                         <p>Providing a sandbox for upskilling in Agentic AI and prompt engineering. Automating mundane
                             tasks, boosting productivity, and fostering a culture of rapid prototyping.</p>
                     </div>
@@ -89,49 +89,57 @@
 
             <div class="container grid-container">
                 <!-- Card 1 -->
-                <div class="glass-card team-card fade-in">
+                <div class="glass-card team-card fade-in interactive-team-card"
+                    data-team-name="G2C (Government to Citizen)">
                     <div class="card-icon">🏛️</div>
                     <h3>G2C (Government to Citizen)</h3>
                     <p>Citizen service AI</p>
                 </div>
                 <!-- Card 2 -->
-                <div class="glass-card team-card fade-in delay-1">
+                <div class="glass-card team-card fade-in delay-1 interactive-team-card"
+                    data-team-name="B2C (Business to Consumer)">
                     <div class="card-icon">🛒</div>
                     <h3>B2C (Business to Consumer)</h3>
                     <p>E-commerce bots</p>
                 </div>
                 <!-- Card 3 -->
-                <div class="glass-card team-card fade-in delay-2">
+                <div class="glass-card team-card fade-in delay-2 interactive-team-card"
+                    data-team-name="Higher Education">
                     <div class="card-icon">🎓</div>
                     <h3>Higher Education</h3>
                     <p>Admission AI</p>
                 </div>
                 <!-- Card 4 -->
-                <div class="glass-card team-card fade-in delay-3">
+                <div class="glass-card team-card fade-in delay-3 interactive-team-card"
+                    data-team-name="University Services">
                     <div class="card-icon">🏫</div>
                     <h3>University Services</h3>
                     <p>Exam portals</p>
                 </div>
                 <!-- Card 5 -->
-                <div class="glass-card team-card fade-in delay-4">
+                <div class="glass-card team-card fade-in delay-4 interactive-team-card"
+                    data-team-name="Customer Service">
                     <div class="card-icon">🎧</div>
                     <h3>Customer Service</h3>
                     <p>Smart chatbots</p>
                 </div>
                 <!-- Card 6 -->
-                <div class="glass-card team-card fade-in delay-5">
+                <div class="glass-card team-card fade-in delay-5 interactive-team-card"
+                    data-team-name="Kiosk Operations">
                     <div class="card-icon">📱</div>
                     <h3>Kiosk Operations</h3>
                     <p>Touch UI optimizers</p>
                 </div>
                 <!-- Card 7 -->
-                <div class="glass-card team-card fade-in delay-6">
+                <div class="glass-card team-card fade-in delay-6 interactive-team-card"
+                    data-team-name="Skill & Development">
                     <div class="card-icon">📈</div>
                     <h3>Skill & Development</h3>
                     <p>Course recommenders</p>
                 </div>
                 <!-- Card 8 -->
-                <div class="glass-card team-card fade-in delay-7">
+                <div class="glass-card team-card fade-in delay-7 interactive-team-card"
+                    data-team-name="CoE (Center of Excellence)">
                     <div class="card-icon">💡</div>
                     <h3>CoE (Center of Excellence)</h3>
                     <p>Cross-team innovation</p>
@@ -183,7 +191,7 @@
         <!-- Citizen Impact Section -->
         <section class="impact-section" id="citizen-impact">
             <div class="container section-header fade-in">
-                <h2>Impact on <span class="gradient-text">MP Citizens</span></h2>
+                <h2>Impact on <span class="gradient-text">End Users</span></h2>
                 <p>How our AI prototypes translate to better public service delivery.</p>
             </div>
             <div class="container grid-container">
@@ -213,7 +221,7 @@
         <!-- Value for Internal Team Section -->
         <section class="value-section bg-alternate" id="team-value">
             <div class="container section-header fade-in">
-                <h2>Value for the <span class="gradient-text">MPOnline Team</span></h2>
+                <h2>Value for the <span class="gradient-text">Enterprise Team</span></h2>
                 <p>Why you should spend your Fridays coding with us.</p>
             </div>
             <div class="container value-content grid-container">
@@ -263,13 +271,13 @@
                     <summary>Will these prototypes go live?</summary>
                     <div class="faq-answer">
                         <p>Yes. The goal of the Leadership Demo Day is to get approval to integrate successful
-                            prototypes into production MPOnline systems.</p>
+                            prototypes into production Enterprise systems.</p>
                     </div>
                 </details>
                 <details class="faq-item glass-card delay-3">
                     <summary>Can citizens directly join the club?</summary>
                     <div class="faq-answer">
-                        <p>Currently, the AI Club is meant for MPOnline internal teams and select partners building the
+                        <p>Currently, the AI Club is meant for Enterprise internal teams and select partners building the
                             infrastructure, but the end products directly serve the citizens.</p>
                     </div>
                 </details>
@@ -327,13 +335,13 @@
     <footer class="footer" id="discord-link">
         <div class="container footer-content">
             <div class="footer-links">
-                <a href="#" id="open-chat-btn" class="footer-link">
+                <a href="#" class="footer-link open-chat-trigger">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                         fill="currentColor">
                         <path
                             d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z" />
                     </svg>
-                    Open Chat / Join Discord
+                    Open ConnectMPOTeam
                 </a>
                 <a href="#" id="open-channel-btn" class="footer-link">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
@@ -354,13 +362,147 @@
         </div>
     </footer>
 
+    <!-- Auth Modal UI -->
+    <div id="auth-modal" class="auth-modal hidden">
+        <div class="chat-backdrop"></div>
+        <div class="auth-card">
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-target="login">Login</button>
+                <button class="auth-tab" data-target="register">Register</button>
+            </div>
+
+            <form id="login-form" class="auth-form active">
+                <h3>Welcome Back!</h3>
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" required placeholder="Enter your email">
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" required placeholder="Enter password">
+                </div>
+                <p id="login-error-msg" class="auth-error-message hidden">Error placeholder</p>
+                <button type="submit" class="cta-button form-submit">Login & Connect</button>
+                <div style="margin-top: 12px; text-align: center;">
+                    <a href="#" id="forgot-password-link"
+                        style="color: #00a8ff; font-size: 0.85rem; text-decoration: none;">Forgot Password?</a>
+                </div>
+            </form>
+
+            <form id="forgot-password-form" class="auth-form hidden">
+                <h3>Reset Password</h3>
+                <p style="color: #b5bac1; font-size: 0.85rem; margin-bottom: 20px; text-align: center;">Enter your exact
+                    email to receive a mock reset link.</p>
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" id="forgot-pw-email" required placeholder="Enter your registered email">
+                </div>
+                <p id="forgot-error-msg" class="auth-error-message hidden">Error placeholder</p>
+                <button type="submit" class="cta-button form-submit">Send Reset Link</button>
+                <div style="margin-top: 12px; text-align: center;">
+                    <a href="#" id="back-to-login-link"
+                        style="color: #b5bac1; font-size: 0.85rem; text-decoration: none;">&larr; Back to Login</a>
+                </div>
+            </form>
+
+            <form id="reset-password-form" class="auth-form hidden">
+                <h3>Create New Password</h3>
+                <p style="color: #b5bac1; font-size: 0.85rem; margin-bottom: 20px; text-align: center;">Simulating
+                    visiting the reset link from your email.</p>
+                <div class="input-group">
+                    <label>New Password</label>
+                    <input type="password" id="reset-pw-new" required placeholder="Enter new password">
+                </div>
+                <div class="input-group">
+                    <label>Confirm Password</label>
+                    <input type="password" id="reset-pw-confirm" required placeholder="Confirm new password">
+                </div>
+                <p id="reset-error-msg" class="auth-error-message hidden">Error placeholder</p>
+                <button type="submit" class="cta-button form-submit" style="background-color: #23a559;">Reset &
+                    Login</button>
+            </form>
+
+            <form id="register-form" class="auth-form hidden">
+                <h3>Create an Account</h3>
+                <div class="input-group">
+                    <label>Name</label>
+                    <input type="text" id="reg-name" required placeholder="Your full name">
+                </div>
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" required placeholder="Enter your email">
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" required placeholder="Create password">
+                </div>
+                <p id="register-error-msg" class="auth-error-message hidden">Error placeholder</p>
+                <button type="submit" class="cta-button form-submit">Register & Connect</button>
+            </form>
+        </div>
+    </div>
+
+
+
+    <!-- Team Content Modal UI -->
+    <div id="team-modal" class="auth-modal hidden">
+        <div class="chat-backdrop"></div>
+        <div class="auth-card" style="max-width: 600px; width: 95%;">
+            <div
+                style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 16px; margin-bottom: 20px;">
+                <h3 id="team-modal-title" style="margin: 0;">Team Name</h3>
+                <button id="close-team-modal" class="close-chat-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                <h4 style="color: #f2f3f5; font-weight: 500; margin: 0;">Team Members</h4>
+                <div style="flex: 1; max-width: 250px; margin: 0 16px;">
+                    <input type="text" id="team-search-input" placeholder="Search members..." autocomplete="off"
+                        style="width: 100%; background-color: #1e1f22; border: 1px solid rgba(0,0,0,0.3); color: #dbdee1; padding: 6px 12px; border-radius: 4px; font-size: 0.85rem; box-sizing: border-box; outline: none;">
+                </div>
+                <div style="display: flex; gap: 8px;">
+                    <label class="cta-button" for="csv-upload-input"
+                        style="background: #2b2d31; color: #dbdee1; padding: 6px 12px; font-size: 0.85rem; cursor: pointer;">
+                        Import CSV
+                        <input type="file" id="csv-upload-input" accept=".csv" style="display: none;">
+                    </label>
+                    <button class="cta-button" id="team-add-member-btn" style="padding: 6px 12px; font-size: 0.85rem;">+
+                        Add Member</button>
+                </div>
+            </div>
+
+            <div
+                style="background: #232428; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+                <table style="width: 100%; text-align: left; border-collapse: collapse; font-size: 0.9rem;">
+                    <thead style="display: table; width: calc(100% - 8px); table-layout: fixed;">
+                        <tr style="background: #1e1f22; color: #949ba4; border-bottom: 1px solid rgba(0,0,0,0.2);">
+                            <th style="padding: 12px; font-weight: 500;">Emp ID</th>
+                            <th style="padding: 12px; font-weight: 500;">Name</th>
+                            <th style="padding: 12px; font-weight: 500;">Email</th>
+                            <th style="padding: 12px; font-weight: 500;">Phone</th>
+                        </tr>
+                    </thead>
+                    <tbody id="team-members-list" style="display: block; max-height: 300px; overflow-y: auto;">
+                        <!-- Members injected by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
     <!-- Chat Modal UI -->
     <div id="chat-modal" class="chat-modal hidden">
         <div class="chat-backdrop"></div>
         <div class="chat-window">
             <div class="chat-sidebar">
                 <div class="chat-server-header">
-                    <h3>MPOnline AI Club</h3>
+                    <h3>Enterprise AI Club</h3>
                 </div>
                 <div class="chat-channels">
                     <div class="channel active" data-channel="general">
@@ -376,6 +518,9 @@
                         <span class="channel-hash">#</span> announcements
                     </div>
                 </div>
+                <button id="create-team-btn" class="sidebar-action-btn">
+                    + Create Team
+                </button>
                 <div class="chat-user-panel">
                     <div class="user-avatar">SM</div>
                     <div class="user-details">
@@ -389,13 +534,36 @@
                     <div class="chat-header-title">
                         <span class="channel-hash">#</span> <span id="current-channel-name">general</span>
                     </div>
-                    <button id="close-chat-btn" class="close-chat-btn">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="18" y1="6" x2="6" y2="18"></line>
-                            <line x1="6" y1="6" x2="18" y2="18"></line>
-                        </svg>
-                    </button>
+                    <div class="chat-header-actions">
+                        <button id="view-members-btn" class="header-action-btn" title="View Members">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </button>
+                        <button id="add-member-btn" class="header-action-btn" title="Add Member">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="8.5" cy="7" r="4"></circle>
+                                <line x1="20" y1="8" x2="20" y2="14"></line>
+                                <line x1="23" y1="11" x2="17" y2="11"></line>
+                            </svg>
+                        </button>
+                        <button id="close-chat-btn" class="close-chat-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <line x1="18" y1="6" x2="6" y2="18"></line>
+                                <line x1="6" y1="6" x2="18" y2="18"></line>
+                            </svg>
+                        </button>
+                    </div>
                 </div>
                 <div class="chat-messages" id="chat-messages">
                     <div class="chat-welcome">
@@ -413,6 +581,64 @@
                     </div>
                 </div>
             </div>
+        </div>
+    </div>
+
+    <!-- Action Prompt Modal for Chat Features -->
+    <div id="action-modal" class="action-modal hidden">
+        <div class="action-backdrop"></div>
+        <div class="action-card">
+            <h3 id="action-title">Action</h3>
+            <form id="action-form" style="position: relative;">
+                <input type="text" id="action-input" required autocomplete="off" placeholder="Enter value...">
+                <div id="action-autocomplete-dropdown" class="autocomplete-dropdown hidden"></div>
+                <div class="action-buttons">
+                    <button type="button" class="cancel-btn" id="action-cancel-btn">Cancel</button>
+                    <button type="submit" class="cta-button" id="action-submit-btn">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Advanced Add Member Modal -->
+    <div id="advanced-add-member-modal" class="action-modal hidden" style="z-index: 1003;">
+        <div class="action-backdrop"></div>
+        <div class="action-card">
+            <h3>Add New Member</h3>
+            <form id="advanced-add-member-form">
+                <div class="input-group" style="margin-bottom: 12px;">
+                    <label
+                        style="display: block; font-size: 0.85rem; color: #949ba4; margin-bottom: 4px; font-family: 'Inter', sans-serif;">Emp
+                        ID</label>
+                    <input type="text" id="new-member-empid" required placeholder="e.g. EMP-5421"
+                        style="width: 100%; background-color: #1e1f22; border: 1px solid rgba(0,0,0,0.3); color: #dbdee1; padding: 10px 12px; border-radius: 4px; font-size: 1rem; box-sizing: border-box;">
+                </div>
+                <div class="input-group" style="margin-bottom: 12px;">
+                    <label
+                        style="display: block; font-size: 0.85rem; color: #949ba4; margin-bottom: 4px; font-family: 'Inter', sans-serif;">Full
+                        Name</label>
+                    <input type="text" id="new-member-name" required placeholder="John Doe"
+                        style="width: 100%; background-color: #1e1f22; border: 1px solid rgba(0,0,0,0.3); color: #dbdee1; padding: 10px 12px; border-radius: 4px; font-size: 1rem; box-sizing: border-box;">
+                </div>
+                <div class="input-group" style="margin-bottom: 12px;">
+                    <label
+                        style="display: block; font-size: 0.85rem; color: #949ba4; margin-bottom: 4px; font-family: 'Inter', sans-serif;">Email
+                        ID</label>
+                    <input type="email" id="new-member-email" required placeholder="john.doe@company.com"
+                        style="width: 100%; background-color: #1e1f22; border: 1px solid rgba(0,0,0,0.3); color: #dbdee1; padding: 10px 12px; border-radius: 4px; font-size: 1rem; box-sizing: border-box;">
+                </div>
+                <div class="input-group" style="margin-bottom: 24px;">
+                    <label
+                        style="display: block; font-size: 0.85rem; color: #949ba4; margin-bottom: 4px; font-family: 'Inter', sans-serif;">Phone
+                        No</label>
+                    <input type="tel" id="new-member-phone" required placeholder="+91 9876543210"
+                        style="width: 100%; background-color: #1e1f22; border: 1px solid rgba(0,0,0,0.3); color: #dbdee1; padding: 10px 12px; border-radius: 4px; font-size: 1rem; box-sizing: border-box;">
+                </div>
+                <div class="action-buttons">
+                    <button type="button" class="cancel-btn" id="close-advanced-add-member">Cancel</button>
+                    <button type="submit" class="cta-button">Add to Team</button>
+                </div>
+            </form>
         </div>
     </div>
 

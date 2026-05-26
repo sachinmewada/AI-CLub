@@ -1,0 +1,7 @@
+{
+    "employee_id": "test123",
+    "name": "Test User",
+    "email": "test@example.com",
+    "phone": "+1234567890",
+    "designation": "Developer"
+}

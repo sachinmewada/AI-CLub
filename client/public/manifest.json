@@ -1,0 +1,22 @@
+{
+    "short_name": "AI Club",
+    "name": "AI Club",
+    "icons": [
+        {
+            "src": "/logo.png",
+            "type": "image/png",
+            "sizes": "192x192"
+        },
+        {
+            "src": "/logo.png",
+            "type": "image/png",
+            "sizes": "512x512"
+        }
+    ],
+    "start_url": "/",
+    "background_color": "#020617",
+    "display": "standalone",
+    "scope": "/",
+    "theme_color": "#020617",
+    "description": "Collaborate, build, and deploy AI solutions with real-world impact."
+}
